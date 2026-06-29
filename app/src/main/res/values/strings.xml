@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StekMaat</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_weer">Weer</string>
+    <string name="tab_vangsten">Vangsten</string>
+    <string name="tab_statistieken">Statistieken</string>
+    <string name="tab_meer">Meer</string>
+    <string name="start_sessie">Start sessie</string>
+    <string name="start_sessie_sub">Vangsten bijhouden</string>
+    <string name="vangsten">Vangsten</string>
+    <string name="zwaarste">Zwaarste</string>
+    <string name="gemiddeld">Gemiddeld</string>
+    <string name="vangst_toevoegen">Vangst toevoegen</string>
+    <string name="opslaan">Opslaan</string>
+    <string name="annuleren">Annuleren</string>
+    <string name="vissoort">Vissoort</string>
+    <string name="gewicht_kg">Gewicht (kg)</string>
+    <string name="water">Viswater</string>
+    <string name="aas">Aas</string>
+    <string name="notitie">Notitie (optioneel)</string>
+    <string name="geen_vangsten">Nog geen vangsten</string>
+    <string name="kg">kg</string>
+    <string name="instellingen">Instellingen</string>
+    <string name="gewicht_eenheid">Gewicht eenheid</string>
+    <string name="kilo">Kilo</string>
+    <string name="pond">Pond</string>
+    <string name="beste_visdag">Beste visdag</string>
+    <string name="weer_laden">Weer laden…</string>
+    <string name="locatie_nodig">Locatie toestemming nodig voor weer</string>
+    <string name="verwijderen">Verwijderen</string>
+    <string name="wis_filter">Wis filter</string>
+    <string name="zoek_water">Zoek op water…</string>
+</resources>

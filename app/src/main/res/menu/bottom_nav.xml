@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/tab_home" />
+    <item
+        android:id="@+id/nav_planning"
+        android:icon="@drawable/ic_weer"
+        android:title="@string/tab_weer" />
+    <item
+        android:id="@+id/nav_logboek"
+        android:icon="@drawable/ic_vangsten"
+        android:title="Logboek" />
+    <item
+        android:id="@+id/nav_statistieken"
+        android:icon="@drawable/ic_statistieken"
+        android:title="@string/tab_statistieken" />
+    <item
+        android:id="@+id/nav_meer"
+        android:icon="@drawable/ic_meer"
+        android:title="@string/tab_meer" />
+</menu>

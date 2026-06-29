@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vissoort *"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/et_vissoort"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="bijv. Brasem"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gewicht (kg) *"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/et_gewicht"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="bijv. 1.25"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Viswater"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/et_water"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="bijv. Amsterdam-Rijnkanaal"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aas"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/et_aas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="bijv. Maïs"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notitie"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/et_notitie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Optionele notitie…"
+            android:inputType="textMultiLine"
+            android:minLines="2" />
+
+    </LinearLayout>
+</ScrollView>

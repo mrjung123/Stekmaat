@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oranje">#2E6B4F</color>
+    <color name="oranje_licht">#4A8F6A</color>
+    <color name="oranje_donker">#17362C</color>
+    <color name="groen_helder">#7DBA43</color>
+    <color name="groen_zacht">#E8F5EE</color>
+    <color name="wit">#FFFFFF</color>
+    <color name="achtergrond">#F0F5F2</color>
+    <color name="kaart_wit">#FFFFFF</color>
+    <color name="tekst_donker">#17231F</color>
+    <color name="tekst_grijs">#66736A</color>
+    <color name="divider">#D9E3DA</color>
+    <color name="groen">#4CAF50</color>
+    <color name="rood">#F44336</color>
+    <color name="weer_bg">#56635E</color>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StekMaat" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/oranje</item>
+        <item name="colorPrimaryDark">@color/oranje_donker</item>
+        <item name="colorAccent">@color/groen_helder</item>
+        <item name="android:windowBackground">@color/achtergrond</item>
+        <item name="android:statusBarColor">@color/oranje_donker</item>
+        <item name="android:navigationBarColor">@color/wit</item>
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+    <style name="KaartStijl">
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/kaart_wit</item>
+    </style>
+</resources>
